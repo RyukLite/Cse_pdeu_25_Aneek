@@ -3,7 +3,7 @@
 int main() {
     float dollars;
     float rupees;
-    const float EXCHANGE_RATE = 48;
+    const float EXCHANGE_RATE = 82;
     
     printf("Enter amount in dollars: $");
     scanf("%f", &dollars);
